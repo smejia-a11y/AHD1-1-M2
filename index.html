@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gimnasio</title>
+    <link rel="stylesheet" href="CSS/styles.css">
+</head>
+<body>
+    <header class="header">
+        <h1>Gimnasio Fit</h1>
+    </header>
+    <section class="hero">
+        <h2>Transforma tu cuerpo</h2>
+    </section>
+    <main class="contenedor">
+        <h2>Planes</h2>
+        <section class="grid-planes">
+            <div class="card">
+                <h3>Básico</h3>
+                <p>Accesos general al gimnasio</p>
+                <button onclick="inscribirse('BÁSICO')">Inscribirse</button>
+            </div>
+            <div class="card">
+                <h3>Premium</h3>
+                <p>Clases grupales</p>
+                <button onclick="inscribirse('Premium')">Inscribirse</button>
+            </div>
+            <div class="card">
+                <h3>Pro</h3>
+                <p>Entrenador personal</p>
+                <button onclick="inscribirse('PRO')">Inscribirse</button>
+            </div>
+        </section>
+
+        <!-- Entrenadores -->
+         <h2>Entrenadores</h2>
+         <section class="grid-entrenadores">
+            <div class="card">
+                <h3>Jorge López</h3>
+                <button onclick="entrenador('Jorge López')">Selecciona a tu entrenador</button>
+            </div>
+            <div class="card">
+                <h3>Adrea Gutierrez</h3>
+                <p>Entrenador de crossfit</p>
+                <button onclick="entrenador('Andrea Gutierrez')">Selecciona a tu entrenador</button>
+            </div>
+         </section>
+    </main>
+    <footer class="footer">
+        <p>2026 Gimnasio Fit</p>
+    </footer>
+    <script src="JS/app.js"></script>
+
+</body>
+</html>

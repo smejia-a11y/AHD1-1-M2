@@ -1,0 +1,24 @@
+@mixin flex-center{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+@mixin boton{
+    background-color: $color-terciario;
+    color: $color-primario;
+    border: none;
+    padding: 10px;
+    cursor: pointer;
+    border-radius: 8px;
+    font-weight: bold;
+    
+    &:hover{
+        background-color: $color-blanco;
+    }
+}
+
+@mixin responsive($size){
+    @media(max-width: $size){
+        @content;
+    }
+}
